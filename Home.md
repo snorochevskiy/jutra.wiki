@@ -4,7 +4,7 @@ Jutra is a web-based tool that allows to monitor the statistics for your junit t
 It works in two modes:
 
 * Used to load XML junit reports to Juntra's database
-* Web application that displays statistics (see https://github.com/snorochevskiy/jutra/wiki/Screenshots )
+* Web application that displays statistics (see [screenshots](https://github.com/snorochevskiy/jutra/wiki/Screenshots) )
 
 ## How to load JUnit reports
 
