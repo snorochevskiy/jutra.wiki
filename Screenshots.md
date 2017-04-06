@@ -2,7 +2,7 @@
 ![Display branches](https://dl.dropboxusercontent.com/u/4585791/jutra/jutra-dashboard.png)
 
 ## Branch details
-![display all test launches for branch](https://dl.dropboxusercontent.com/u/4585791/jutra/jutra-branch_details.png)
+![display all test launches for branch](https://www.dropbox.com/s/ef01zzluuhne73i/jutra-branch_details.png)
 
 ## Test run details
 ![Tests run results](https://dl.dropboxusercontent.com/u/4585791/jutra/jutra-run_details.png)
